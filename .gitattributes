@@ -1,0 +1,4 @@
+
+# GitHub Actions workflow YAML must use LF.
+.github/workflows/*.yml text eol=lf
+.github/workflows/*.yaml text eol=lf
